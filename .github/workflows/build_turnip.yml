@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        variant: [a7xx, a7xx-oneui, a8xx, a8xx-patched, unified]
+        variant: [unified]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,4 +51,5 @@ jobs:
             "$archive" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft \
             --title "Turnip R3 ${{ matrix.variant }} build ${GITHUB_RUN_NUMBER}" \
             --notes "GitHub Actions could not store the build artifact. This draft contains the ZIP from the build.")
-          printf '[Download the ZIP from the draft release](%s)\n' "$release_url" >> "$GITHUB_STEP_SUMMARY"
+          printf '[Download the ZIP from the draft release](%s)\n' "$release_url" >> "$GITHUB_STEP_SUMMA
+          RY"
